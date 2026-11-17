@@ -1,5 +1,6 @@
 <p>
   <a href="https://marcelodevops.github.io/">
+    <p>Check my résumé</p>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/marcelodevops/marcelodevops.github.io/blob/main/calvincloud.png">
       <source media="(prefers-color-scheme: light)" srcset="https://github.com/marcelodevops/marcelodevops.github.io/blob/main/calvincloud.png">
@@ -11,7 +12,6 @@
   <label>
     Latest project:
   </label>
-
 - Dupond autonomous project coordination experiment
 </p>
 <p>
