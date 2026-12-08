@@ -1,5 +1,7 @@
 <p>
-  <p>Check my résumé</p>
+ <a href="https://marcelodevops.github.io/">Check my CV</a>
+</p>
+<p>
   <a href="https://marcelodevops.github.io/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/marcelodevops/marcelodevops.github.io/blob/main/calvincloud.png">
