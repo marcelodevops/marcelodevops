@@ -110,19 +110,14 @@ Senior Platform Engineer and DevOps/SRE Leader with **21+ years of overall IT ex
 
 ---
 
-## 🚀 Latest Project
+## 🚀 Latest Projects
 
-**[Dupond](https://github.com/marcelodevops/dupond/)** — Autonomous project coordination experiment.
-
-<p align="center">
-  <a href="https://github.com/marcelodevops/dupond/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/marcelodevops/dupond/blob/main/resources/dupond-banner.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://github.com/marcelodevops/dupond/blob/main/resources/dupond-banner.png">
-      <img alt="Dupond — Autonomous project coordination experiment" src="https://github.com/marcelodevops/dupond/blob/main/resources/dupond-banner.png" width="900">
-    </picture>
-  </a>
-</p>
+* **[Dupond](https://github.com/marcelodevops/dupond)** — Autonomous, server-authoritative task-to-Pull-Request orchestration system that runs provider-independent coding workers (Gemini, OpenAI) in isolated Git worktrees with sandboxed verification and human approval gates.
+* **[Pipebridge](https://github.com/marcelodevops/pipebridge)** — Python CLI that parses and migrates declarative Jenkins pipelines (`Jenkinsfile`) to GitHub Actions workflows, producing evidence-backed migration reports and reviewable drafts without silently discarding unsupported steps.
+* **[Switchyard](https://github.com/marcelodevops/switchyard)** — Deterministic AI worker routing and dispatch framework (LangGraph & MCP) that selects coding and reasoning agents by capability, cost, and speed preferences with read-only process inspection.
+* **[Agent Bootstrap (`projboot`)](https://github.com/marcelodevops/agent-bootstrap)** — Python CLI ([PyPI](https://pypi.org/project/agent-bootstrap/)) for scaffolding AI-agent-ready projects from curated language templates, workflow presets, or tree layouts, with one-command GitHub repository creation.
+* **[A2A Local CLI Agents](https://github.com/marcelodevops/a2a-local-cli-agents)** — Multi-agent interoperability experiment coordinating local CLI coding agents (Antigravity, Qoder, and GitHub Copilot) over the Agent-to-Agent (A2A) protocol.
+* **[Helmgen](https://github.com/marcelodevops/helmgen)** — CLI tool to automatically generate production-ready Kubernetes Helm charts from Docker Compose configurations.
 
 ---
 
